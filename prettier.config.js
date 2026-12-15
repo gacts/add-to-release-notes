@@ -1,5 +1,5 @@
 /**
- * @see https://prettier.io/docs/en/configuration.html
+ * @see https://prettier.io/docs/configuration.html
  * @type {import("prettier").Config}
  */
 const config = {

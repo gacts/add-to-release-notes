@@ -40,6 +40,10 @@ jobs:
             > This release requires migration steps. See [MIGRATION.md](./MIGRATION.md)
 ```
 
+> [!TIP]
+> Use [Dependabot](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/auto-update-actions)
+> to keep this action updated in your repository.
+
 ## Customizing
 
 ### Inputs
@@ -177,14 +181,11 @@ jobs:
 
 To release a new version:
 
-- Build the action distribution (`make build` or `npm run build`).
+- Build the action distribution (`npm run build`).
 - Commit and push changes (including `dist` directory changes - this is important) to the `master|main` branch.
 - Publish the new release using the repo releases page (the git tag should follow the `vX.Y.Z` format).
 
 Major and minor git tags (`v1` and `v1.2` if you publish a `v1.2.Z` release) will be updated automatically.
-
-> [!TIP]
-> Use [Dependabot](https://bit.ly/45zwLL1) to keep this action updated in your repository.
 
 ## Support
 
@@ -200,11 +201,8 @@ This is open-source software licensed under the [MIT License][link_license].
 [badge_build]:https://img.shields.io/github/actions/workflow/status/gacts/add-to-release-notes/tests.yml?branch=master&maxAge=30
 [badge_release_version]:https://img.shields.io/github/release/gacts/add-to-release-notes.svg?maxAge=30
 [badge_license]:https://img.shields.io/github/license/gacts/add-to-release-notes.svg?longCache=true
-[badge_release_date]:https://img.shields.io/github/release-date/gacts/add-to-release-notes.svg?maxAge=180
-[badge_commits_since_release]:https://img.shields.io/github/commits-since/gacts/add-to-release-notes/latest.svg?maxAge=45
 [badge_issues]:https://img.shields.io/github/issues/gacts/add-to-release-notes.svg?maxAge=45
 [badge_pulls]:https://img.shields.io/github/issues-pr/gacts/add-to-release-notes.svg?maxAge=45
-
 [link_build]:https://github.com/gacts/add-to-release-notes/actions
 [link_license]:https://github.com/gacts/add-to-release-notes/blob/master/LICENSE
 [link_issues]:https://github.com/gacts/add-to-release-notes/issues
